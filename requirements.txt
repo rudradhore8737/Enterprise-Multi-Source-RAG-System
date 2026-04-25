@@ -1,0 +1,17 @@
+llama-index
+llama-index-llms-gemini
+llama-index-embeddings-gemini
+google-generativeai
+streamlit
+faiss-cpu
+python-dotenv
+beautifulsoup4
+pandas
+networkx
+pyvis
+llama-index-readers-web
+llama-index-vector-stores-faiss
+llama-index-embeddings-huggingface
+pymupdf
+pypdf
+llama-index-readers-file
